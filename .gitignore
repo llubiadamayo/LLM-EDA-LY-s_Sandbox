@@ -1,0 +1,30 @@
+# ==========================================
+# Digital IC Project .gitignore
+# ==========================================
+
+# 1. 深度忽略所有 run 目录及其内部的所有文件
+**/run/
+
+# 2. 忽略所有 EDA 工具产生的缓存文件夹
+**/csrc/
+**/simv.daidir/
+**/DVEfiles/
+**/verdiLog/
+
+# 3. 忽略二进制文件、波形文件和日志
+*.fsdb
+*.vpd
+*.vcd
+simv
+simv.*
+*.log
+*.key
+novas.*
+
+# 4. 忽略 Python 的环境和缓存
+__pycache__/
+*.pyc
+.env
+
+# 5. 忽略 VS Code 临时文件
+.vscode/
